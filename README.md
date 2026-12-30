@@ -15,3 +15,7 @@ Needs Java 17 or later and Maven.
 ```
 mvn test
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
